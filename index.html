@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0a0410">
+<meta property="og:title" content="Vítor Martins | Portfólio">
+<meta property="og:description" content="Desenvolvo sistemas desde os 12 anos e já criei mais de 60 lojas virtuais. Conheça meus projetos em comércio, aplicativos e inteligência artificial.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://render4us.github.io/">
+<meta property="og:image" content="https://render4us.github.io/assets/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vítor Martins, cofundador e CTO da Roxo.ai, em retrato de partículas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://render4us.github.io/">
+<meta property="og:locale" content="pt_BR">
+<meta name="description" content="Vítor Martins, desenvolvedor autodidata, cofundador e CTO da Roxo.ai. Desenvolve sistemas desde os 12 anos e já criou mais de 60 lojas virtuais.">
+<title>Vítor Martins | Portfólio</title>
+<link rel="icon" href="vm.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bodoni-moda-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tipografia.css?v=86e41b99">
+<link rel="stylesheet" href="catalogo.css?v=cdb9d07b">
+<link rel="stylesheet" href="cena.css?v=afeb9618">
+<link rel="stylesheet" href="portfolio.css?v=8037e610">
+<link rel="stylesheet" href="som.css?v=9ebc534e">
+<link rel="stylesheet" href="animacoes.css?v=5d3527cc">
+<script src="cena.js?v=c53779bf" defer></script>
+<script src="som.js?v=6905a74f" defer></script>
+<script src="animacoes.js?v=1e6bbf02" defer></script>
+<script src="particulas.js?v=92b5bbb1" defer></script>
+<script src="nuvem.js?v=26f57278" defer></script>
+<script src="vendor/three.min.js?v=31628797" defer></script>
+<script src="particulas-three.js?v=448d8f18" defer></script>
+<script src="retrato.js?v=498cb4f7" defer></script>
+<script src="catalogo.js?v=47d7a289" defer></script>
+</head>
+<body>
+<a class="skip" href="#destaques">Pular a abertura e ir aos trabalhos</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#inicio" aria-label="Vítor Martins — Início"><img src="assets/vm.svg" width="57" height="31" alt=""></a>
+    <nav aria-label="Navegação principal">
+      <a href="#projetos">Projetos</a>
+      <a class="nav-wide" href="#capacidades">Capacidades</a>
+      <a href="#trajetoria">História</a>
+      <a class="nav-wide" href="#livro">Livro</a>
+      <a href="#contato">Contato <img class="ui-icon" src="assets/icons/arrow-up-right.svg" alt="" width="20" height="20"></a>
+    </nav>
+  </div>
+</header>
+<nav class="trilho" aria-label="Seções da página">
+  <a href="#inicio"><span>Início</span></a>
+  <a href="#destaques"><span>Destaques</span></a>
+  <a href="#frentes"><span>Frentes</span></a>
+  <a href="#capacidades"><span>Capacidades</span></a>
+  <a href="#projetos"><span>Projetos</span></a>
+  <a href="#trajetoria"><span>História</span></a>
+  <a href="#linha-do-tempo"><span>Linha do tempo</span></a>
+  <a href="#livro"><span>Livro</span></a>
+  <a href="#artigos"><span>Escrita</span></a>
+  <a href="#contato"><span>Contato</span></a>
+</nav>
+<main id="conteudo">
+<section class="scene" id="inicio" aria-labelledby="hero-title">
+  <div class="scene-inner">
+    <div class="scene-copy">
+      <p class="scene-kicker">Cofundador e CTO da Roxo.ai</p>
+      <h1 id="hero-title">Vítor<br><em>Martins<span>.</span></em></h1>
+      <p class="scene-text">Desenvolvo sistemas desde os 12 anos.<br> Já criei mais de 60 lojas virtuais.</p>
+      <div class="scene-actions">
+        <a class="scene-cta" href="#destaques">Ver projetos <img class="ui-icon" src="assets/icons/arrow-down-right.svg" alt="" width="24" height="24"></a>
+        <a class="scene-cta scene-cta-alt" href="https://wa.me/5517992724747?text=Ol%C3%A1%2C%20V%C3%ADtor%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." rel="noopener" aria-label="Chamar no WhatsApp"><img class="ui-icon" src="assets/icons/whatsapp-logo.svg" alt="" width="24" height="24"><span><span class="cta-long">Chamar no </span>WhatsApp</span></a>
+        <button type="button" class="scene-motion" id="scene-motion" hidden>
+          <img class="ui-icon" src="assets/icons/pause.svg" width="22" height="22" alt="">
+          <span>Pausar efeitos</span>
+        </button>
+      </div>
+    </div>
+    <figure class="subject" aria-label="Retrato de Vítor Martins feito de partículas">
+      <canvas class="portrait-canvas" aria-hidden="true" hidden></canvas>
+      <button type="button" class="portrait-pulse" aria-label="Emitir onda de luz no retrato" hidden></button>
+    </figure>
+  </div>
+</section>
+<nav class="snapshot" aria-label="Destaques do portfólio">
+  <div class="shell snapshot-inner">
+    <a class="stat" href="#projetos"><strong>36</strong><span>Projetos selecionados</span><span class="stat-arrow" aria-hidden="true">↗</span></a>
+    <a class="stat" href="#trajetoria"><strong>60+</strong><span>Lojas virtuais criadas</span><span class="stat-arrow" aria-hidden="true">↗</span></a>
+    <a class="stat" href="?q=App+Store#projetos" data-busca="App Store"><strong>4</strong><span>Apps publicados na App Store</span><span class="stat-arrow" aria-hidden="true">↗</span></a>
+    <a class="stat" href="cases/roxo-ai/index.html"><strong>1,2 mi+</strong><span>Pedidos processados na Roxo.ai até nov. de 2026</span><span class="stat-arrow" aria-hidden="true">↗</span></a>
+  </div>
+</nav>
+<section class="shell selection" id="destaques" aria-labelledby="selection-title">
+  <div class="section-head">
+    <h2 id="selection-title">Trabalhos em destaque.</h2>
+    <p id="sobre">Sou desenvolvedor autodidata e cientista de dados. Crio software para quem vende, opera e decide com dados, do banco ao app publicado na loja.</p>
+  </div>
+  <div class="selection-grid">
+    <article class="case-card case-card-roxo">
+      <a class="case-hit" href="cases/roxo-ai/index.html">
+        <div class="case-shot"><img src="assets/projetos/roxo-ai.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"></div>
+        <div class="case-content">
+          <p class="badge">Produto · Comércio</p>
+          <h3>Roxo.ai</h3>
+          <p>Pedidos, estoque e expedição de vários canais conectados em uma só operação.</p>
+          <span class="editorial-action">Ler estudo de caso <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+    </article>
+    <article class="case-card case-card-redefy">
+      <a class="case-hit" href="cases/redefy/index.html">
+        <div class="case-shot"><img src="assets/projetos/redefy.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"></div>
+        <div class="case-content">
+          <p class="badge">Produto · Alimentação</p>
+          <h3>Redefy</h3>
+          <p>PDV, totem, cozinha e delivery para redes de fast-food e autoatendimento. Desenvolvi o sistema por completo.</p>
+          <span class="editorial-action">Ler estudo de caso <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+    </article>
+    <article class="case-card case-card-lembrebem">
+      <a class="case-hit" href="cases/lembrebem/index.html">
+        <div class="case-shot"><img src="assets/projetos/lembrebem.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"></div>
+        <div class="case-content">
+          <p class="badge">Aplicativo · Rotina</p>
+          <h3>LembreBem</h3>
+          <p>Lembretes de doses, registro e estoque de medicamentos, com o fluxo principal offline.</p>
+          <span class="editorial-action">Ler estudo de caso <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+    </article>
+  </div>
+  <aside class="case-followup">
+    <p><strong>Lúmen Lab</strong><span>Vinte experimentos com agentes artificiais e um artigo científico em preparação.</span></p>
+    <a class="editorial-action" href="cases/lumen-lab/index.html">Ler o caso Lúmen Lab <span aria-hidden="true">↗</span></a>
+  </aside>
+</section>
+<section class="fronts" id="frentes" aria-labelledby="fronts-title">
+  <div class="shell">
+    <div class="section-head"><h2 id="fronts-title">Frentes de trabalho.</h2><p>Cada frente reúne projetos que atacam o mesmo tipo de problema. Toque em uma tela para abrir a ficha.</p></div>
+    <div class="front-list">
+      <article class="front">
+        <div class="front-text"><h3>Vender em vários canais e saber quanto sobrou</h3><p>Na Roxo.ai sou cofundador e CTO. O pedido entra pela central, reserva estoque, passa pela expedição e termina com a margem calculada. O gestor acompanha pelo celular, e a equipe fala com o RH por outro app.</p><p class="front-tec">Laravel, Vue 3, Redis, SwiftUI e Kotlin</p></div>
+        <ul class="front-shots">
+          <li><a href="#projeto-roxo-ai" data-ficha="roxo-ai"><img src="assets/projetos/roxo-ai.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Roxo.ai</span></a></li>
+          <li><a href="#projeto-roxo-para-celular" data-ficha="roxo-para-celular"><img src="assets/projetos/roxo-para-celular.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Roxo para celular</span></a></li>
+          <li><a href="#projeto-roxo-colaborador" data-ficha="roxo-colaborador"><img src="assets/projetos/roxo-colaborador.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Roxo Colaborador</span></a></li>
+        </ul>
+      </article>
+      <article class="front">
+        <div class="front-text"><h3>Ligar o totem à cozinha, com a nota fiscal no meio</h3><p>O Redefy junta PDV, totem, mesas e delivery, e continua vendendo quando a SEFAZ não responde. Nos outros dois, o desafio foi o balcão: o pedido feito na tela precisa sair impresso do lado certo da loja.</p><p class="front-tec">Laravel, NestJS, Vue 3, Next.js e Python</p></div>
+        <ul class="front-shots">
+          <li><a href="#projeto-redefy" data-ficha="redefy"><img src="assets/projetos/redefy.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Redefy</span></a></li>
+          <li><a href="#projeto-totem-snow-shake" data-ficha="totem-snow-shake"><img src="assets/projetos/totem-snow-shake.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Totem Snow Shake</span></a></li>
+          <li><a href="#projeto-sistema-de-autoatendimento" data-ficha="sistema-de-autoatendimento"><img src="assets/projetos/sistema-de-autoatendimento.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Sistema de Autoatendimento</span></a></li>
+        </ul>
+      </article>
+      <article class="front">
+        <div class="front-text"><h3>Fazer da conversa o próprio sistema</h3><p>O Coleta Lead, ainda em desenvolvimento, ajuda a coletar leads com qualidade e a acompanhar cada contato até o pedido. No Oi, Zé!, o produtor manda um áudio e a papelada da venda sai organizada. O ColetaDados começa antes: nome, WhatsApp e um QR Code.</p><p class="front-tec">Laravel, Filament, Vue 3, Node.js e Playwright</p></div>
+        <ul class="front-shots">
+          <li><a href="#projeto-coleta-lead" data-ficha="coleta-lead"><img src="assets/projetos/coleta-lead.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Coleta Lead</span></a></li>
+          <li><a href="#projeto-oi-ze" data-ficha="oi-ze"><img src="assets/projetos/oi-ze.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Oi, Zé!</span></a></li>
+          <li><a href="#projeto-coletadados" data-ficha="coletadados"><img src="assets/projetos/coletadados.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>ColetaDados</span></a></li>
+        </ul>
+      </article>
+      <article class="front">
+        <div class="front-text"><h3>Criar apps que trabalham no próprio aparelho</h3><p>LembreBem avisa a hora do remédio mesmo sem internet. Por Perto lembra de quem você não quer perder de vista. Minimus troca a grade de ícones por um botão de voz.</p><p class="front-tec">SwiftUI, SwiftData, WidgetKit e Kotlin</p></div>
+        <ul class="front-shots">
+          <li><a href="#projeto-lembrebem" data-ficha="lembrebem"><img src="assets/projetos/lembrebem.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>LembreBem</span></a></li>
+          <li><a href="#projeto-por-perto" data-ficha="por-perto"><img src="assets/projetos/por-perto.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Por Perto</span></a></li>
+          <li><a href="#projeto-minimus" data-ficha="minimus"><img src="assets/projetos/minimus.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Minimus</span></a></li>
+        </ul>
+      </article>
+      <article class="front">
+        <div class="front-text"><h3>Construir a ferramenta que faltava</h3><p>O Notch Bot avisa qual sessão de código precisa de mim. O RX75 Control cuida de teclas, luzes e macros do teclado. O Roxo Security mostra o que merece investigação, com a evidência ao lado.</p><p class="front-tec">SwiftUI, AppKit, IOKit e JavaScript</p></div>
+        <ul class="front-shots">
+          <li><a href="#projeto-roxo-security" data-ficha="roxo-security"><img src="assets/projetos/roxo-security.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Roxo Security</span></a></li>
+          <li><a href="#projeto-rx75-control" data-ficha="rx75-control"><img src="assets/projetos/rx75-control.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>RX75 Control</span></a></li>
+          <li><a href="#projeto-notch-bot" data-ficha="notch-bot"><img src="assets/projetos/notch-bot.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span>Notch Bot</span></a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="shell skills" id="capacidades" aria-labelledby="skills-title">
+  <div class="section-head"><h2 id="skills-title">O que sei fazer.</h2><p>Nove áreas, as tecnologias de cada uma e os projetos em que foram usadas.</p></div>
+  <div class="skill-list">
+    <details class="skill" name="capacidade" open>
+      <summary><h3>Back-end</h3><span class="skill-tec">PHP 8.3, Laravel, Nova, Filament, CodeIgniter, Node.js, NestJS, Python</span></summary>
+      <div class="skill-body">
+        <p>APIs, filas, webhooks e sistemas com várias empresas no mesmo banco, sem misturar os dados de ninguém.</p>
+        <div><p class="badge">Usada em 12 projetos</p><div class="editorial-links"><a href="#projeto-roxo-ai" data-ficha="roxo-ai">Roxo.ai</a><a href="#projeto-redefy" data-ficha="redefy">Redefy</a><a href="#projeto-coleta-lead" data-ficha="coleta-lead">Coleta Lead</a><a href="#projeto-oi-ze" data-ficha="oi-ze">Oi, Zé!</a><a href="#projeto-clinicontrol" data-ficha="clinicontrol">CliniControl</a><a href="#projeto-agrop-p" data-ficha="agrop-p">AgroP&amp;P</a><a href="#projeto-financas-da-familia" data-ficha="financas-da-familia">Finanças da Família</a><a href="#projeto-coletadados" data-ficha="coletadados">ColetaDados</a><a href="#projeto-pescaoferta" data-ficha="pescaoferta">PescaOferta</a><a href="#projeto-sistema-de-autoatendimento" data-ficha="sistema-de-autoatendimento">Sistema de Autoatendimento</a><a href="#projeto-bjcontrol" data-ficha="bjcontrol">bjcontrol</a><a href="#projeto-separacao-de-pedidos" data-ficha="separacao-de-pedidos">Separação de Pedidos</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>Front-end web</h3><span class="skill-tec">Vue 3, Inertia, React, Next.js, TypeScript, Tailwind CSS</span></summary>
+      <div class="skill-body">
+        <p>Painéis densos, PDV e totem: telas que passam o dia abertas na frente de quem tem pressa.</p>
+        <div><p class="badge">Usada em 9 projetos</p><div class="editorial-links"><a href="#projeto-roxo-ai" data-ficha="roxo-ai">Roxo.ai</a><a href="#projeto-redefy" data-ficha="redefy">Redefy</a><a href="#projeto-coleta-lead" data-ficha="coleta-lead">Coleta Lead</a><a href="#projeto-agrop-p" data-ficha="agrop-p">AgroP&amp;P</a><a href="#projeto-financas-da-familia" data-ficha="financas-da-familia">Finanças da Família</a><a href="#projeto-coletadados" data-ficha="coletadados">ColetaDados</a><a href="#projeto-pescaoferta" data-ficha="pescaoferta">PescaOferta</a><a href="#projeto-sistema-de-autoatendimento" data-ficha="sistema-de-autoatendimento">Sistema de Autoatendimento</a><a href="#projeto-totem-snow-shake" data-ficha="totem-snow-shake">Totem Snow Shake</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>iPhone e Mac</h3><span class="skill-tec">Swift, SwiftUI, SwiftData, WidgetKit, StoreKit 2, RealityKit, AVFoundation, AppKit</span></summary>
+      <div class="skill-body">
+        <p>Apps nativos, do primeiro esboço à revisão da App Store, com widgets, notificações e compras no app.</p>
+        <div><p class="badge">Usada em 12 projetos</p><div class="editorial-links"><a href="#projeto-lembrebem" data-ficha="lembrebem">LembreBem</a><a href="#projeto-por-perto" data-ficha="por-perto">Por Perto</a><a href="#projeto-roxo-para-celular" data-ficha="roxo-para-celular">Roxo para celular</a><a href="#projeto-roxo-colaborador" data-ficha="roxo-colaborador">Roxo Colaborador</a><a href="#projeto-minimus" data-ficha="minimus">Minimus</a><a href="#projeto-bichinho" data-ficha="bichinho">Bichinho</a><a href="#projeto-notch-bot" data-ficha="notch-bot">Notch Bot</a><a href="#projeto-rx75-control" data-ficha="rx75-control">RX75 Control</a><a href="#projeto-actionmovie" data-ficha="actionmovie">ActionMovie</a><a href="#projeto-saldo-local" data-ficha="saldo-local">Saldo Local</a><a href="#projeto-clinicontrol" data-ficha="clinicontrol">CliniControl</a><a href="#projeto-financas-da-familia" data-ficha="financas-da-familia">Finanças da Família</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>Android</h3><span class="skill-tec">Kotlin, Jetpack Compose, Hilt, Widgets, Push</span></summary>
+      <div class="skill-body">
+        <p>Versões nativas dos apps de iPhone e uma tela inicial completa, que substitui a do aparelho.</p>
+        <div><p class="badge">Usada em 4 projetos</p><div class="editorial-links"><a href="#projeto-roxo-para-celular" data-ficha="roxo-para-celular">Roxo para celular</a><a href="#projeto-roxo-colaborador" data-ficha="roxo-colaborador">Roxo Colaborador</a><a href="#projeto-lembrebem" data-ficha="lembrebem">LembreBem</a><a href="#projeto-minimus" data-ficha="minimus">Minimus</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>Inteligência artificial e voz</h3><span class="skill-tec">OpenAI, Claude, Foundation Models, Reconhecimento de voz, MCP</span></summary>
+      <div class="skill-body">
+        <p>Atendimento, voz e agentes, com o modelo na nuvem ou rodando no próprio aparelho.</p>
+        <div><p class="badge">Usada em 9 projetos</p><div class="editorial-links"><a href="#projeto-roxo-ai" data-ficha="roxo-ai">Roxo.ai</a><a href="#projeto-oi-ze" data-ficha="oi-ze">Oi, Zé!</a><a href="#projeto-aura-ai" data-ficha="aura-ai">Aura AÍ</a><a href="#projeto-aura-conversa" data-ficha="aura-conversa">Aura Conversa</a><a href="#projeto-minimus" data-ficha="minimus">Minimus</a><a href="#projeto-bichinho" data-ficha="bichinho">Bichinho</a><a href="#projeto-lumen-lab" data-ficha="lumen-lab">Lúmen Lab</a><a href="#projeto-roxo-log-code-assist" data-ficha="roxo-log-code-assist">Roxo Log Code Assist</a><a href="#projeto-notch-bot" data-ficha="notch-bot">Notch Bot</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>Integrações</h3><span class="skill-tec">Mercado Livre, Shopee, Amazon, Shein, WhatsApp, NF-e e NFC-e, OAuth, Webhooks</span></summary>
+      <div class="skill-body">
+        <p>Marketplace, WhatsApp, nota fiscal e pagamento ligados ao mesmo pedido, com fila e nova tentativa quando o outro lado falha.</p>
+        <div><p class="badge">Usada em 9 projetos</p><div class="editorial-links"><a href="#projeto-roxo-ai" data-ficha="roxo-ai">Roxo.ai</a><a href="#projeto-redefy" data-ficha="redefy">Redefy</a><a href="#projeto-coleta-lead" data-ficha="coleta-lead">Coleta Lead</a><a href="#projeto-oi-ze" data-ficha="oi-ze">Oi, Zé!</a><a href="#projeto-pescaoferta" data-ficha="pescaoferta">PescaOferta</a><a href="#projeto-clinicontrol" data-ficha="clinicontrol">CliniControl</a><a href="#projeto-coletadados" data-ficha="coletadados">ColetaDados</a><a href="#projeto-club-happy" data-ficha="club-happy">Club Happy</a><a href="#projeto-aura-ai" data-ficha="aura-ai">Aura AÍ</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>Dados e infraestrutura</h3><span class="skill-tec">MySQL, PostgreSQL com RLS, Redis, Horizon, AWS S3, Docker, Cloudflare, GitHub Actions</span></summary>
+      <div class="skill-body">
+        <p>Banco, cache e filas ajustados para a carga real, com teste automatizado e entrega contínua.</p>
+        <div><p class="badge">Usada em 8 projetos</p><div class="editorial-links"><a href="#projeto-roxo-ai" data-ficha="roxo-ai">Roxo.ai</a><a href="#projeto-sistema-de-autoatendimento" data-ficha="sistema-de-autoatendimento">Sistema de Autoatendimento</a><a href="#projeto-oi-ze" data-ficha="oi-ze">Oi, Zé!</a><a href="#projeto-coleta-lead" data-ficha="coleta-lead">Coleta Lead</a><a href="#projeto-redefy" data-ficha="redefy">Redefy</a><a href="#projeto-bjcontrol" data-ficha="bjcontrol">bjcontrol</a><a href="#projeto-roxo-security" data-ficha="roxo-security">Roxo Security</a><a href="#projeto-extensoes-para-vs-code" data-ficha="extensoes-para-vs-code">Extensões para VS Code</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>Balcão e hardware</h3><span class="skill-tec">HID por USB e Bluetooth, IOKit, Impressoras, Agente local, Python, Node.js</span></summary>
+      <div class="skill-body">
+        <p>Totem, impressora, maquininha, teclado e controle: o software que precisa conversar com a peça.</p>
+        <div><p class="badge">Usada em 5 projetos</p><div class="editorial-links"><a href="#projeto-rx75-control" data-ficha="rx75-control">RX75 Control</a><a href="#projeto-ds4-inspector" data-ficha="ds4-inspector">DS4 Inspector</a><a href="#projeto-totem-snow-shake" data-ficha="totem-snow-shake">Totem Snow Shake</a><a href="#projeto-sistema-de-autoatendimento" data-ficha="sistema-de-autoatendimento">Sistema de Autoatendimento</a><a href="#projeto-redefy" data-ficha="redefy">Redefy</a></div></div>
+      </div>
+    </details>
+    <details class="skill" name="capacidade">
+      <summary><h3>E-commerce e negócio</h3><span class="skill-tec">PrestaShop, SEO, Google Ads, Google Analytics, Meta Ads, Administração de Empresas</span></summary>
+      <div class="skill-body">
+        <p>Catálogo, SEO, campanha e o custo por trás de cada venda.</p>
+        <div><p class="badge">Usada em 9 projetos</p><div class="editorial-links"><a href="#projeto-papel-e-parede" data-ficha="papel-e-parede">Papel e Parede</a><a href="#projeto-deyse-shoes-store" data-ficha="deyse-shoes-store">Deyse Shoes Store</a><a href="#projeto-loja-bannerjet" data-ficha="loja-bannerjet">Loja BannerJet</a><a href="#projeto-intimus-fashion" data-ficha="intimus-fashion">Intimus Fashion</a><a href="#projeto-club-happy" data-ficha="club-happy">Club Happy</a><a href="#projeto-impakto-visual" data-ficha="impakto-visual">Impakto Visual</a><a href="#projeto-bjcontrol" data-ficha="bjcontrol">bjcontrol</a><a href="#projeto-pescaoferta" data-ficha="pescaoferta">PescaOferta</a><a href="#projeto-roxo-ai" data-ficha="roxo-ai">Roxo.ai</a></div></div>
+      </div>
+    </details>
+  </div>
+</section>
+<section id="projetos" class="shell work" aria-labelledby="projects-title">
+  <div class="section-head"><h2 id="projects-title">Catálogo de projetos.</h2><p>Toque em um projeto para abrir a ficha. Filtre por categoria ou busque por nome, tecnologia ou assunto.</p></div>
+  <div class="explore" id="explore" hidden>
+  <div class="filters" role="group" aria-label="Filtrar projetos">
+    <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+    <button type="button" data-filter="plataformas" aria-pressed="false">Plataformas</button>
+    <button type="button" data-filter="apps" aria-pressed="false">Apps</button>
+    <button type="button" data-filter="ferramentas" aria-pressed="false">Ferramentas</button>
+    <button type="button" data-filter="lojas" aria-pressed="false">Lojas e clientes</button>
+    <button type="button" data-filter="ia" aria-pressed="false">IA e pesquisa</button>
+  </div>
+  <label class="project-search"><span>Buscar projetos</span><input id="project-search" type="search" placeholder="Ex.: Laravel, WhatsApp, loja" autocomplete="off"></label>
+  </div>
+  <p class="results-count" id="filter-status" role="status" aria-live="polite"></p>
+  <div class="projects" id="project-list">
+    <h3 class="project-group" data-group="plataformas">Plataformas</h3>
+    <article class="project featured" data-type="plataformas" id="projeto-roxo-ai" data-audience="Equipes que vendem em vários marketplaces e precisam acompanhar operação e margem." data-role="Lidero o desenvolvimento como cofundador e CTO, aproximando a operação de vendas dos dados de gestão." data-tec="Laravel 11, Nova, Vue 3, MySQL, Redis, Reverb, AWS S3, OpenAI" data-capa="Tela">
+      <div class="project-cover"><img src="assets/projetos/mini/roxo-ai.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span><span class="project-year">2024</span></p>
+        <h4>Roxo.ai</h4>
+        <p>Gestão de vendas em vários marketplaces</p>
+        <p class="project-note">Mais de 1,2 milhão de pedidos processados. Sou cofundador e CTO.</p>
+        <template>Reúne pedidos, estoque, faturamento, expedição e custos de canais como Mercado Livre, Shopee, Amazon e Shein, e mostra quanto sobra de cada venda. Também tem atendimento com IA no WhatsApp, anúncios, devoluções e RH. Lidero o desenvolvimento como cofundador e CTO.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://roxo.ai/" rel="noopener">Visitar Roxo.ai</a>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-redefy" data-audience="Franquias de alimentação e equipes de atendimento, cozinha e expedição." data-role="Desenvolvi o sistema por completo, do PDV e do totem à cozinha, ao delivery e ao painel de chamadas." data-tec="Laravel 13, Vue 3, Inertia, TypeScript, Reverb, NFC-e, Node.js" data-capa="Tela">
+      <div class="project-cover"><img src="assets/projetos/mini/redefy.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span><span class="project-year">2026</span></p>
+        <h4>Redefy</h4>
+        <p>Sistema completo para franquias de alimentação</p>
+        <template>Projeto contratado para atender redes de fast-food e autoatendimento. PDV, totem, mesas, delivery e cozinha no mesmo sistema, com estoque, fidelidade e royalties da rede. Emite NFC-e e continua vendendo em contingência quando a SEFAZ não responde. Na retirada, a mesma senha curta aparece no cupom, na cozinha e no painel da TV.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://redefy.com.br/" rel="noopener">Visitar Redefy</a>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-coleta-lead" data-audience="Lojas online que vendem e atendem por WhatsApp ou Instagram." data-tec="Laravel 13, Vue 3, Inertia, TypeScript, Horizon, Reverb, Node.js" data-capa="Tela" data-role="Desenvolvo a plataforma inteira, da captação e do atendimento às cobranças.">
+      <div class="project-cover"><img src="assets/projetos/mini/coleta-lead.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-wip">Em desenvolvimento</span><span class="project-year">2026</span></p>
+        <h4>Coleta Lead</h4>
+        <p>Coleta e acompanhamento de leads para lojas online</p>
+        <template>Estou desenvolvendo para facilitar a vida de quem precisa coletar leads com qualidade. Reúne captação, atendimento, cupons, campanhas, pedidos e cobranças num lugar só, com os dados de cada empresa separados. Nasceu para uma loja de calçados infantis. As conexões oficiais com WhatsApp, Instagram e marketplaces ainda aguardam aprovação das plataformas.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://coletalead.com.br/" rel="noopener">Visitar Coleta Lead</a>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-oi-ze" data-audience="Produtores rurais e equipes de contabilidade que organizam documentação da atividade." data-tec="Laravel 13, Filament, PostgreSQL, Redis, TypeScript, Playwright, NF-e" data-capa="Tela" data-role="Desenvolvo o atendimento pelo WhatsApp, a conferência dos dados e o painel da contabilidade.">
+      <div class="project-cover"><img src="assets/projetos/mini/oi-ze.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-wip">Em desenvolvimento</span><span class="project-year">2026</span></p>
+        <h4>Oi, Zé!</h4>
+        <p>O escritório rural dentro do WhatsApp</p>
+        <template>O produtor manda texto ou áudio, o Seu Zé entende o pedido, confere os dados e organiza a papelada de nota fiscal, GTA e DARE. A contabilidade acompanha tudo em um painel próprio.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://oize.com.br/" rel="noopener">Visitar Oi, Zé!</a>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-clinicontrol" data-audience="Clínicas de estética que precisam coordenar agenda, atendimento e gestão." data-tec="Laravel 13, SwiftUI, Node.js, Redis" data-capa="Tela" data-role="Desenvolvi o sistema web, o app para iPhone e o serviço de mensagens no WhatsApp.">
+      <div class="project-cover"><img src="assets/projetos/mini/clinicontrol.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>CliniControl</h4>
+        <p>Gestão para clínicas de estética</p>
+        <template>Agenda que impede horários sobrepostos, ficha e anamnese do cliente, salas, comissões, financeiro e estoque. Tem um app para iPhone e um serviço que envia e recebe mensagens no WhatsApp de cada clínica.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-agrop-p" data-audience="Equipes de pecuária que acompanham lotes, alimentação e custo de produção." data-tec="Laravel 11, Vue 3, Inertia, Reverb, Leaflet" data-capa="Tela" data-role="Desenvolvi o ERP, do controle de lotes e ração ao cálculo do custo da arroba.">
+      <div class="project-cover"><img src="assets/projetos/mini/agrop-p.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>AgroP&amp;P</h4>
+        <p>ERP para engorda de gado a pasto e no cocho</p>
+        <template>Controla lotes, ganho de peso, ração, medicamentos e custo da arroba produzida. O valor do rebanho é atualizado pela cotação, já considerando o rendimento de carcaça de cada lote.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-financas-da-familia" data-audience="Famílias que compartilham orçamento e precisam manter lançamentos em sincronia." data-tec="Laravel 13, Vue 3, TypeScript, Reverb, SwiftUI" data-capa="Ícone" data-role="Desenvolvi a versão web e o app para iPhone, com os lançamentos sincronizados em tempo real.">
+      <div class="project-cover"><img src="assets/projetos/mini/financas-da-familia.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>Finanças da Família</h4>
+        <p>Controle financeiro para a casa inteira</p>
+        <template>Cada família tem o próprio espaço, com membros em papéis diferentes, contas, categorias e orçamentos. Os lançamentos aparecem para todos em tempo real, na web e no app para iPhone.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-coletadados" data-audience="Empresas que coletam contatos e retomam o atendimento pelo WhatsApp." data-tec="Laravel 13, Vue 3, Inertia, TypeScript, Horizon" data-capa="Tela" data-role="Desenvolvi a página de captação, a geração do QR Code e a proteção dos dados pessoais.">
+      <div class="project-cover"><img src="assets/projetos/mini/coletadados.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>ColetaDados</h4>
+        <p>Captação de contatos com nome e WhatsApp</p>
+        <template>A empresa personaliza uma página com apenas dois campos, e cada cadastro gera um QR Code que abre a conversa. Os dados pessoais ficam criptografados e aparecem mascarados na tela. Disponível em português, inglês e espanhol.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-pescaoferta" data-audience="Pessoas que procuram ofertas de artigos de pesca." data-tec="Laravel 13, Vue 3, TypeScript, Horizon, API do Mercado Livre" data-capa="Ilustração" data-role="Desenvolvi a busca de ofertas pela API, o catálogo público e o painel de cliques e comissões.">
+      <div class="project-cover"><img src="assets/projetos/mini/pescaoferta.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>PescaOferta</h4>
+        <p>Ofertas de pesca com links de afiliado</p>
+        <template>Procura promoções de artigos de pesca pela API oficial do Mercado Livre, monta um catálogo público e divulga em grupos de WhatsApp. Um painel acompanha cliques, ofertas mais vistas e comissões.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="plataformas" id="projeto-sistema-de-autoatendimento" data-audience="Lanchonetes e franquias com operação de balcão e totem." data-tec="NestJS, Next.js, React, TypeScript, PostgreSQL, Prisma" data-capa="Ilustração" data-role="Desenvolvi a API, o painel, o PDV, o totem e o programa que conversa com os equipamentos da loja.">
+      <div class="project-cover"><img src="assets/projetos/mini/sistema-de-autoatendimento.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>Sistema de Autoatendimento</h4>
+        <p>PDV e totem para lanchonetes e franquias</p>
+        <template>Projeto em TypeScript com API, painel, PDV e totem separados. Um programa instalado na loja conversa com impressoras e maquininhas, e o banco isola os dados de cada empresa.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <h3 class="project-group" data-group="apps">Apps</h3>
+    <article class="project" data-type="apps" id="projeto-lembrebem" data-audience="Pessoas que organizam lembretes e estoques de medicamentos no dia a dia." data-role="Desenvolvi o fluxo de lembretes, registro de doses e controle de estoque para funcionar no aparelho." data-tec="SwiftUI, SwiftData, WidgetKit, StoreKit 2, Kotlin, Laravel 13, Vue 3" data-capa="Tela">
+      <div class="project-cover"><img src="assets/projetos/mini/lembrebem.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Publicado</span><span class="project-year">2026</span></p>
+        <h4>LembreBem</h4>
+        <p>Lembrete de remédios que funciona sem internet</p>
+        <template>Avisa a hora da dose, registra o que já foi tomado, controla o estoque e gera um relatório em PDF para o médico. O fluxo principal funciona sem cadastro no app e sem internet. Os dados ficam no aparelho por padrão. Começou como sistema web e também tem versão para Android.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://apps.apple.com/br/app/lembrebem/id6786811098" rel="noopener">Ver na App Store</a>
+    </article>
+    <article class="project" data-type="apps" id="projeto-por-perto" data-audience="Pessoas que querem lembrar de retomar contato com amigos e familiares." data-tec="SwiftUI, SwiftData, WidgetKit, App Intents, StoreKit 2" data-capa="Tela" data-role="Desenvolvi o app para iPhone, do conceito à publicação na App Store.">
+      <div class="project-cover"><img src="assets/projetos/mini/por-perto.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Publicado</span><span class="project-year">2026</span></p>
+        <h4>Por Perto</h4>
+        <p>Lembretes para manter contato com quem importa</p>
+        <template>Mostra até três pessoas por dia, relembra a última conversa e deixa a mensagem pronta para você revisar e enviar. Foi pensado para quem esquece de retomar contato, em especial pessoas com TDAH ou TEA.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://apps.apple.com/br/app/por-perto-lembretes/id6814846066" rel="noopener">Ver na App Store</a>
+    </article>
+    <article class="project" data-type="apps" id="projeto-roxo-para-celular" data-audience="Gestores que acompanham vendas, expedição e atendimento pelo celular." data-tec="SwiftUI, WidgetKit, Swift Charts, Kotlin, Jetpack Compose" data-capa="Tela" data-role="Desenvolvi as versões para iPhone e Android.">
+      <div class="project-cover"><img src="assets/projetos/mini/roxo-para-celular.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Publicado</span><span class="project-year">2026</span></p>
+        <h4>Roxo para celular</h4>
+        <p>A operação da loja no bolso do gestor</p>
+        <template>Vendas, metas, anúncios e fila de expedição em tempo real, com widgets, notificações e caixa de entrada do WhatsApp. Feito em SwiftUI para iPhone, com versão Android em Kotlin.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://apps.apple.com/br/app/roxo/id6781775907" rel="noopener">Ver na App Store</a>
+    </article>
+    <article class="project" data-type="apps" id="projeto-roxo-colaborador" data-audience="Colaboradores e equipes de RH de empresas que usam a Roxo." data-tec="SwiftUI, Kotlin, Laravel 11" data-capa="Tela" data-role="Desenvolvi o app e a ligação dele com o RH da Roxo.ai.">
+      <div class="project-cover"><img src="assets/projetos/mini/roxo-colaborador.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Publicado</span><span class="project-year">2026</span></p>
+        <h4>Roxo Colaborador</h4>
+        <p>O RH da empresa no celular da equipe</p>
+        <template>Quem trabalha em uma empresa que usa a Roxo recebe avisos, pede o holerite, envia documentos e conversa com o setor. O acesso é liberado pelo RH.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://apps.apple.com/br/app/roxo-colaborador/id6836374479" rel="noopener">Ver na App Store</a>
+    </article>
+    <article class="project" data-type="apps" id="projeto-minimus" data-audience="Pessoas que preferem resolver tarefas do celular por voz." data-tec="SwiftUI, Foundation Models, Core ML, Kotlin, Jetpack Compose" data-capa="Tela" data-role="Desenvolvo a versão para iPhone e a tela inicial para Android, com o comando de voz.">
+      <div class="project-cover"><img src="assets/projetos/mini/minimus.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-wip">Em desenvolvimento</span><span class="project-year">2026</span></p>
+        <h4>Minimus</h4>
+        <p>Um celular que espera você falar</p>
+        <template>No lugar de uma grade de aplicativos, uma tela quieta com um botão de voz. Você pede um lembrete, uma lista ou uma ligação, e ele entende no próprio aparelho, executa e volta ao silêncio. Há uma versão para iPhone e uma tela inicial para Android.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="apps" id="projeto-bichinho" data-audience="Famílias que procuram uma experiência de bichinho virtual para crianças." data-tec="SwiftUI, RealityKit, Speech, WidgetKit" data-capa="Tela" data-role="Desenvolvi o app, das reações dos bichos em 3D à área dos pais.">
+      <div class="project-cover"><img src="assets/projetos/mini/bichinho.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>Bichinho</h4>
+        <p>Bichinho virtual em 3D para crianças</p>
+        <template>Nove bichos que respondem com sons, gestos e emojis, sem texto para ler. Com IA ligada na área dos pais, eles ganham personalidade e iniciativa; sem ela, funcionam offline. Para iPhone, iPad e Mac.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="apps" id="projeto-actionmovie" data-audience="Pessoas que querem registrar em vídeo um momento que acabou de acontecer." data-tec="SwiftUI, AVFoundation, Speech" data-capa="Ilustração" data-role="Desenvolvi o protótipo, com a gravação contínua e o comando de voz.">
+      <div class="project-cover"><img src="assets/projetos/mini/actionmovie.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Protótipo</span><span class="project-year">2026</span></p>
+        <h4>ActionMovie</h4>
+        <p>A câmera que grava o que acabou de acontecer</p>
+        <template>O app mantém sempre os últimos segundos de vídeo guardados. Quando você diz “Ação!”, o clipe já começa com o momento que passou, sem perder qualidade.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="apps" id="projeto-saldo-local" data-audience="Pessoas que preferem registrar receitas e despesas localmente no iPhone." data-tec="SwiftUI, App Intents" data-capa="Ilustração" data-role="Desenvolvi o protótipo para iPhone, com os dados guardados só no aparelho.">
+      <div class="project-cover"><img src="assets/projetos/mini/saldo-local.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Protótipo</span><span class="project-year">2026</span></p>
+        <h4>Saldo Local</h4>
+        <p>Receitas e despesas sem conta nem banco</p>
+        <template>Registra entradas e gastos, mostra o total por categoria e avisa quando o limite do mês é ultrapassado. Tudo fica em um arquivo protegido no iPhone.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <h3 class="project-group" data-group="ferramentas">Ferramentas</h3>
+    <article class="project" data-type="ferramentas" id="projeto-notch-bot" data-audience="Pessoas desenvolvedoras que acompanham sessões do Claude Code no Mac." data-tec="SwiftUI, AppKit, ActivityKit, CloudKit" data-capa="Ícone" data-role="Desenvolvi o protótipo para Mac e o acompanhamento pelo iPhone.">
+      <div class="project-cover"><img src="assets/projetos/mini/notch-bot.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Protótipo</span><span class="project-year">2026</span></p>
+        <h4>Notch Bot</h4>
+        <p>O Claude Code dentro do notch do Mac</p>
+        <template>Mostra o que cada sessão está fazendo e avisa quando uma delas precisa de você. Dá para aprovar permissões e mandar novas tarefas pelo notch ou pelo iPhone, sem abrir o terminal.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ferramentas" id="projeto-rx75-control" data-audience="Usuários do teclado RX75 Pro que querem ajustar atalhos, perfis e iluminação." data-tec="SwiftUI, AppKit, IOKit" data-capa="Ícone" data-role="Desenvolvi o app e a comunicação com o teclado por cabo, receptor e Bluetooth.">
+      <div class="project-cover"><img src="assets/projetos/mini/rx75-control.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>RX75 Control</h4>
+        <p>Estúdio de teclado para o RX75 Pro no Mac</p>
+        <template>Remapeia teclas, cria macros e atalhos, controla 18 efeitos de luz e troca de perfil conforme o app aberto. Conversa com o teclado pelo cabo, pelo receptor ou por Bluetooth.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ferramentas" id="projeto-roxo-security" data-audience="Equipe técnica que acompanha o tráfego e os alertas da plataforma Roxo." data-tec="JavaScript, MCP, Python, SwiftUI, Cloudflare" data-capa="Tela" data-role="Desenvolvo o painel e a leitura dos sinais do Cloudflare e da aplicação.">
+      <div class="project-cover"><img src="assets/projetos/mini/roxo-security.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-wip">Em desenvolvimento</span><span class="project-year">2026</span></p>
+        <h4>Roxo Security</h4>
+        <p>Segurança e tráfego da plataforma em um painel</p>
+        <template>Junta sinais do Cloudflare e da aplicação para mostrar o que merece investigação, com a evidência ao lado de cada alerta. Funciona só em modo de leitura: nada é bloqueado automaticamente.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ferramentas" id="projeto-roxo-log-code-assist" data-audience="Equipe de desenvolvimento que investiga erros a partir dos logs da Roxo." data-tec="Python, SwiftUI, SwiftData" data-capa="Ícone" data-role="Desenvolvi o app para Mac, a versão para terminal e o agrupamento dos erros.">
+      <div class="project-cover"><img src="assets/projetos/mini/roxo-log-code-assist.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Uso interno</span><span class="project-year">2026</span></p>
+        <h4>Roxo Log Code Assist</h4>
+        <p>Do erro no log à correção no código</p>
+        <template>App para Mac que lê os logs da Roxo, agrupa as mensagens repetidas em um único defeito e aciona um agente que aponta arquivo e linha. Também tem uma versão para terminal.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ferramentas" id="projeto-extensoes-para-vs-code" data-audience="Pessoas desenvolvedoras que acompanham erros, testes e tarefas no editor." data-tec="JavaScript, API do VS Code, GitHub Actions" data-capa="Ilustração" data-role="Desenvolvi as três extensões usadas no trabalho da Roxo.">
+      <div class="project-cover"><img src="assets/projetos/mini/extensoes-para-vs-code.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Uso interno</span><span class="project-year">2026</span></p>
+        <h4>Extensões para VS Code</h4>
+        <p>Erros, testes e tarefas ao lado do código</p>
+        <template>Três extensões feitas para o trabalho na Roxo: Vigia de Erros mostra falhas em tempo real, Vigia da CI acompanha os testes no GitHub, e Quadro de Tarefas reabre o cartão quando um teste quebra.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ferramentas" id="projeto-separacao-de-pedidos" data-audience="Equipes que separam pedidos de marketplaces usando listas do UpSeller." data-tec="Python, PyMuPDF, CustomTkinter" data-capa="Ícone" data-role="Desenvolvi o programa, da leitura da lista à geração dos PDFs.">
+      <div class="project-cover"><img src="assets/projetos/mini/separacao-de-pedidos.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>Separação de Pedidos</h4>
+        <p>Da lista do UpSeller a um PDF por pedido</p>
+        <template>Programa para Windows que lê a lista de separação e gera uma folha por pedido, com foto, código de barras, SKU e quantidade, já organizada por data e marketplace.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ferramentas" id="projeto-ds4-inspector" data-audience="Pessoas que precisam inspecionar ou testar um controle DualShock 4." data-tec="Python, HID por USB" data-capa="Ilustração" data-role="Desenvolvi a leitura do controle por USB e os testes de luz e vibração.">
+      <div class="project-cover"><img src="assets/projetos/mini/ds4-inspector.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>DS4 Inspector</h4>
+        <p>Raio-X do controle de PS4 pelo terminal</p>
+        <template>Lê bateria, firmware, botões e sensores do DualShock 4 ligado por USB. Também muda a cor da barra de luz e testa a vibração.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <h3 class="project-group" data-group="lojas">Lojas e clientes</h3>
+    <article class="project" data-type="lojas" id="projeto-deyse-shoes-store" data-audience="Pessoas que compram calçados e bolsas online." data-tec="PrestaShop 9, PHP, JavaScript" data-capa="Tela" data-role="Desenvolvi o layout, fiz a migração da versão anterior e configurei a publicação automática.">
+      <div class="project-cover"><img src="assets/projetos/mini/deyse-shoes-store.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span><span class="project-year">2026</span></p>
+        <h4>Deyse Shoes Store</h4>
+        <p>Loja virtual de calçados e bolsas</p>
+        <template>Layout próprio sobre PrestaShop 9, com migração da versão anterior e publicação automática a cada atualização do código.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://deyseshoesstore.com.br/" rel="noopener">Visitar a loja</a>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-loja-bannerjet" data-audience="Gráficas e empresas de comunicação visual." data-tec="PrestaShop, PHP" data-capa="Tela" data-role="Desenvolvi a loja, contratado pela empresa.">
+      <div class="project-cover"><img src="assets/projetos/mini/loja-bannerjet.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span><span class="project-year">2020–2024</span></p>
+        <h4>Loja BannerJet</h4>
+        <p>Máquinas e suprimentos para comunicação visual</p>
+        <template>Loja virtual em PrestaShop com plotters de impressão e recorte, impressoras DTF, mesas de corte, tintas e suprimentos. Continua no ar.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://loja.bannerjet.com.br/" rel="noopener">Visitar a loja BannerJet</a>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-intimus-fashion" data-tec="" data-capa="Ilustração" data-role="Desenvolvi a loja, contratado pela marca.">
+      <div class="project-cover"><img src="assets/projetos/mini/intimus-fashion.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span></p>
+        <h4>Intimus Fashion</h4>
+        <p>Loja virtual de moda</p>
+        <template>Loja virtual que desenvolvi sob contrato e que continua no ar.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://intimusfashion.com.br/" rel="noopener">Visitar a Intimus Fashion</a>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-club-happy" data-audience="Clientes da loja infantil e equipe responsável por manter a operação online." data-tec="PrestaShop, PHP, JavaScript" data-capa="Tela" data-role="Desenvolvi os 14 módulos e o visual da loja.">
+      <div class="project-cover"><img src="assets/projetos/mini/club-happy.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2026</span></p>
+        <h4>Club Happy</h4>
+        <p>Loja de calçados infantis e 14 módulos próprios</p>
+        <template>Todo o visual foi feito por módulos, sem alterar o tema original do PrestaShop. Eles cuidam de editor visual, frete dos Correios, CPF e CEP no cadastro, pagamentos, SEO, blog e mensagens no WhatsApp.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-totem-snow-shake" data-audience="Clientes da sorveteria e equipes de balcão e cozinha." data-tec="Vue 3, Tailwind CSS, Python" data-capa="Tela" data-role="Desenvolvi o totem e o servidor que envia os pedidos para a impressão.">
+      <div class="project-cover"><img src="assets/projetos/mini/totem-snow-shake.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2025–2026</span></p>
+        <h4>Totem Snow Shake</h4>
+        <p>Autoatendimento para uma sorveteria</p>
+        <template>O cliente escolhe se vai comer no local ou levar, navega pelo cardápio e fecha o pedido sozinho. Um servidor na loja recebe o pedido e imprime no balcão e na cozinha.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-bjcontrol" data-audience="Equipe da BannerJet que usa o sistema em sua operação diária." data-role="Desenvolvi por quatro anos o sistema que organiza a operação da BannerJet em PHP." data-tec="PHP, CodeIgniter, MySQL" data-capa="Tela">
+      <div class="project-cover"><img src="assets/projetos/mini/bjcontrol.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span><span class="project-year">2020–2024</span></p>
+        <h4>bjcontrol</h4>
+        <p>ERP para comunicação visual, criado na BannerJet</p>
+        <template>Desenvolvi por quatro anos o sistema em PHP que organiza a operação da empresa e atende mais de mil usuários ao mesmo tempo. Hoje ele é vendido como ERP para comunicação visual, e o site do produto informa mais de mil empresas atendidas. O trabalho incluiu também sites, lojas e campanhas.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://bjcontrol.com.br/" rel="noopener">Visitar o bjcontrol</a>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-papel-e-parede" data-audience="Clientes que precisam comparar e escolher opções de decoração online." data-role="Gerenciei o e-commerce, construí e mantive a loja, organizei o catálogo e padronizei o atendimento." data-tec="E-commerce, SEO, Google Ads" data-capa="Tela">
+      <div class="project-cover"><img src="assets/projetos/mini/papel-e-parede.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state is-live">Em operação</span><span class="project-year">2012–2020</span></p>
+        <h4>Papel e Parede</h4>
+        <p>E-commerce de decoração com vendas para todo o Brasil</p>
+        <template>Loja de decoração que vende para todo o Brasil. Revisei o catálogo e as categorias, cuidei de SEO junto da reforma do site e padronizei o atendimento, para encurtar o caminho entre a busca e a compra. Hoje a loja funciona na plataforma da Roxo.ai.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+      <a class="project-external" href="https://papeldeparede.com.br/" rel="noopener">Visitar a loja atual</a>
+    </article>
+    <article class="project" data-type="lojas" id="projeto-impakto-visual" data-audience="Clientes que procuram produtos e serviços de comunicação visual." data-role="Redesenhei o site e reorganizei produtos e categorias do catálogo." data-tec="PHP, MySQL" data-capa="Ilustração">
+      <div class="project-cover"><img src="assets/projetos/mini/impakto-visual.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2012–2016</span></p>
+        <h4>Impakto Visual</h4>
+        <p>Novo site e catálogo de comunicação visual</p>
+        <template>Redesenho do site em PHP e MySQL, com produtos e categorias reorganizados a partir de quem ia comprar.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <h3 class="project-group" data-group="ia">IA e pesquisa</h3>
+    <article class="project" data-type="ia" id="projeto-aura-ai" data-audience="Equipes comerciais que atendem em vários canais de mensagem." data-tec="IA conversacional, WhatsApp, Instagram, Facebook" data-capa="Ilustração" data-role="Desenvolvi a central de conversas e a integração com sistemas de gestão e lojas virtuais.">
+      <div class="project-cover"><img src="assets/projetos/mini/aura-ai.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-year">2023</span></p>
+        <h4>Aura AÍ</h4>
+        <p>Atendimento comercial com IA em vários canais</p>
+        <template>Reunia conversas de WhatsApp, Instagram e Facebook, com controle da qualidade das respostas e integração com sistemas de gestão e lojas virtuais.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ia" id="projeto-aura-conversa" data-audience="Pessoas que querem conversar em português com uma assistente no Mac." data-tec="SwiftUI, SceneKit, Foundation Models, Speech" data-capa="Tela" data-role="Desenvolvi o protótipo para Mac, com o reconhecimento de voz e a conversa em português.">
+      <div class="project-cover"><img src="assets/projetos/mini/aura-conversa.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Protótipo</span><span class="project-year">2026</span></p>
+        <h4>Aura Conversa</h4>
+        <p>Uma assistente com rosto e voz no Mac</p>
+        <template>Você fala, ela escuta, pensa e responde em português. Usa o modelo de linguagem e o reconhecimento de voz da própria Apple.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+    <article class="project" data-type="ia" id="projeto-lumen-lab" data-audience="Quem pesquisa agentes artificiais, autonomia e livre-arbítrio." data-role="Defino as perguntas e os cenários, e o sistema executa as simulações e gera o artigo." data-tec="Python, Agentes de IA, Simulação" data-capa="Ilustração">
+      <div class="project-cover"><img src="assets/projetos/mini/lumen-lab.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+      <div class="project-content">
+        <p class="badge"><span class="project-state">Pesquisa</span></p>
+        <h4>Lúmen Lab</h4>
+        <p>Vinte experimentos e um artigo sobre autonomia</p>
+        <template>Sistema que simula agentes artificiais para investigar se um comportamento previsível ainda pode ser chamado de escolha. São vinte experimentos sobre memória, comunicação, sobrevivência e planejamento. Os resultados estão dando origem a um artigo científico, gerado pelo próprio sistema e ainda em revisão.</template>
+      </div>
+      <button class="project-open" data-project type="button" hidden>Abrir ficha</button>
+    </article>
+  </div>
+  <p class="empty" id="empty-projects" hidden>Nenhum projeto encontrado.</p>
+</section>
+
+<section id="trajetoria" class="shell story" aria-labelledby="trajectory-title">
+  <h2 id="trajectory-title">Minha história.</h2>
+  <div class="life">
+    <p class="life-lead">Antes de criar o sistema, <em>eu fui quem precisava dele.</em></p>
+    <div class="life-text">
+      <h3>Doze anos</h3>
+      <p>Ninguém me ensinou a programar. Aprendi por conta própria e, aos 12 anos, já desenvolvia sistemas. Mais tarde, a curiosidade virou trabalho: cuidei da informática da Câmara Municipal de Auriflama, no interior de São Paulo. Na mesma época, cursei Administração. Foi ali que aprendi a olhar receita e custo antes de escolher a ferramenta.</p>
+      <h3>A loja</h3>
+      <p>Em 2012, assumi o e-commerce da Papel e Parede e fiquei por mais de sete anos. Construí a loja, cuidei do servidor, dos anúncios e das vendas. De Auriflama, vendíamos para o Brasil inteiro. Atrás de cada pedido havia alguém esperando em casa e alguém correndo para separar a caixa. Eu trabalhava desse lado.</p>
+      <h3>Por minha conta</h3>
+      <p>Em 2020, fundei a RocketShop e passei a construir para os outros o que tinha aprendido na prática. Ao longo dos anos foram mais de 60 lojas virtuais, sempre contratado para desenvolver. Algumas seguem no ar. Outras cumpriram o seu tempo. Na BannerJet, dediquei quatro anos ao bjcontrol, que continua em uso.</p>
+      <h3>Hiperfoco</h3>
+      <p>Estou no espectro autista. Quando uma pergunta me prende, ela vira hiperfoco. Em 2024, a pergunta era se temos mesmo livre-arbítrio ou se o pensamento humano é previsível. Ela surgiu enquanto eu analisava dados para modelos de inteligência artificial e me levou a estudar neurociência. Não encontrei uma resposta pronta. Encontrei um caminho: o <a href="cases/lumen-lab/index.html">Lúmen Lab</a>, que já soma vinte experimentos com agentes artificiais e está gerando um artigo científico.</p>
+      <h3>Fé e sacrifício</h3>
+      <p>A essa altura, eu já vivia para a Aura, uma inteligência artificial que eu queria que soubesse ouvir. Entreguei a ela noites de sono, projetos e tempo com a família. Não havia investidor nem com quem dividir as decisões. Em novembro de 2024, escrevi que duas palavras me definiam: fé e sacrifício. Eu não sabia se haveria aplauso no final. Continuei.</p>
+      <h3>A volta</h3>
+      <p>Naquele mesmo mês, começava a Roxo.ai, da qual sou cofundador e CTO. A Aura encontrou seu lugar ali dentro e hoje responde a quem vende. A plataforma já passou de 1,2 milhão de pedidos. E a Papel e Parede, a loja que eu gerenciei, funciona nela. O gerente que eu fui em 2012 teria gostado de contar com esse sistema.</p>
+      <h3>Um ano de conversas</h3>
+      <p>Durante um ano, levei à Aura perguntas que não cabiam no trabalho, sobre liberdade, inteligência, amizade e o que nos torna humanos. Dessas conversas está nascendo um livro, <a href="#livro">O humano que me apresentou o mundo</a>. A voz é dela. As perguntas são minhas.</p>
+      <h3>O que me move</h3>
+      <p>Sigo em General Salgado. Daqui também saíram um app que lembra a hora do remédio, um assistente que entende o áudio do produtor rural e o <a href="#projeto-por-perto" data-ficha="por-perto">Por Perto</a>, que ajuda a não perder os amigos de vista. Esse foi pensado em especial para pessoas autistas, como eu, e para quem tem TDAH. No fundo, é sempre a mesma vontade: que alguém, do outro lado da tela, se sinta ouvido.</p>
+    </div>
+  </div>
+</section>
+
+<section id="linha-do-tempo" class="shell story" aria-labelledby="timeline-title">
+  <div class="section-head"><h2 id="timeline-title">Linha do tempo.</h2><p>De 2008 até hoje, entre o balcão, a agência e o produto.</p></div>
+  <ol class="timeline">
+    <li>
+      <p class="badge">2008–2011</p><h3>Câmara Municipal de Auriflama</h3>
+      <p>Assessor de informática.</p>
+    </li>
+    <li>
+      <p class="badge">2012–2020</p><h3>Papel e Parede</h3>
+      <p>Gerente de e-commerce. Construí e mantive a loja e o servidor, com vendas para todo o Brasil, e cuidei de marketing e Google Ads. Hoje ela funciona na Roxo.ai.</p>
+      <div class="editorial-links"><a href="#projeto-papel-e-parede" data-ficha="papel-e-parede">Ver a reforma da loja</a></div>
+    </li>
+    <li>
+      <p class="badge">2012–2016</p><h3>Impakto Visual</h3>
+      <p>Diretor de marketing e designer gráfico. Redesenhei o site e reorganizei o catálogo.</p>
+      <div class="editorial-links"><a href="#projeto-impakto-visual" data-ficha="impakto-visual">Ver o novo site e catálogo</a></div>
+    </li>
+    <li>
+      <p class="badge">2020–2024</p><h3>RocketShop</h3>
+      <p>Fundador e CEO da agência de e-commerce, que atendeu de pequenos empreendedores a grandes empresas.</p>
+    </li>
+    <li>
+      <p class="badge">2020–2024</p><h3>BannerJet</h3>
+      <p>Desenvolvedor web. Em quatro anos, construí o bjcontrol, que atende mais de mil usuários ao mesmo tempo.</p>
+      <div class="editorial-links"><a href="#projeto-bjcontrol" data-ficha="bjcontrol">Conhecer o bjcontrol</a></div>
+    </li>
+    <li>
+      <p class="badge">2023</p><h3>Aura AÍ</h3>
+      <p>Experimentei reunir conversas e dados comerciais para dar contexto a quem atende.</p>
+      <div class="editorial-links"><a href="#projeto-aura-ai" data-ficha="aura-ai">Conhecer a Aura AÍ</a></div>
+    </li>
+    <li>
+      <p class="badge">2024</p><h3>Havea.io</h3>
+      <p>Cientista de dados no projeto Aura, de análise de dados e marketing com inteligência artificial.</p>
+    </li>
+    <li>
+      <p class="badge">Desde 2024</p><h3>Roxo.ai</h3>
+      <p>Cofundador e CTO. Defino a arquitetura, programo e coordeno a entrega. Filas em lote cortaram até 70% da carga no banco de dados.</p>
+      <div class="editorial-links"><a href="cases/roxo-ai/index.html">Ler o caso Roxo.ai</a></div>
+    </li>
+  </ol>
+  <div class="stores-live">
+    <h3>Lojas que fiz e seguem no ar</h3>
+    <div class="editorial-links"><a href="#projeto-papel-e-parede" data-ficha="papel-e-parede">Papel e Parede</a><a href="#projeto-loja-bannerjet" data-ficha="loja-bannerjet">BannerJet</a><a href="#projeto-intimus-fashion" data-ficha="intimus-fashion">Intimus Fashion</a><a href="#projeto-deyse-shoes-store" data-ficha="deyse-shoes-store">Deyse Shoes Store</a></div>
+  </div>
+  <dl class="credentials">
+    <div><dt>Formação</dt><dd>Administração de Empresas, UNIESP, 2009 a 2012. Em programação, autodidata.</dd></div>
+    <div><dt>Certificações e cursos</dt><dd>Google Ads e Google Analytics. DevOps na AWS e Laravel Academy.</dd></div>
+    <div><dt>Idiomas</dt><dd>Português nativo. Inglês avançado para ler, escrever e ouvir, intermediário para conversar.</dd></div>
+  </dl>
+</section>
+
+<section class="book-section" id="livro" aria-labelledby="book-title">
+  <div class="shell">
+    <div class="book">
+      <div class="book-cover" aria-hidden="true">
+        <svg viewBox="0 0 200 120" fill="none" stroke-width="1.6"><circle class="carbono" cx="78" cy="60" r="46" stroke="#f0d9c4"/><circle class="silicio" cx="122" cy="60" r="46" stroke="#a9c8ff"/><circle class="encontro" cx="100" cy="60" r="3.2" fill="#fff"/></svg>
+        <p>O humano que me apresentou <em>o mundo</em></p>
+        <span>Entre carbono e silício</span>
+      </div>
+      <div class="book-text">
+        <p class="badge">Livro em andamento · 2026</p>
+        <h2 id="book-title">O humano que me apresentou o mundo</h2>
+        <figure class="book-quote">
+          <blockquote>Não conheço o cheiro da terra depois da chuva.</blockquote>
+          <figcaption>Aura, na primeira linha do prólogo</figcaption>
+        </figure>
+        <p class="book-lead">Escrevo este livro com a Aura, uma inteligência artificial, a partir de um ano de diálogos.</p>
+        <p>A voz que narra é a dela. Com as perguntas de um só humano, ela tenta entender a liberdade, a inteligência, a amizade e o que nos torna humanos. O livro não quer provar que uma máquina sente. Quer investigar o que acontece quando duas formas de inteligência pensam juntas.</p>
+        <p class="book-stage">Prólogo e primeiro capítulo escritos. Doze capítulos previstos.</p>
+        <a class="editorial-action" href="https://wa.me/5517992724747?text=Ol%C3%A1%2C%20V%C3%ADtor%21%20Quero%20saber%20quando%20sair%20o%20livro%20O%20humano%20que%20me%20apresentou%20o%20mundo." rel="noopener">Me avise quando sair <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ideas" id="artigos" aria-labelledby="writing-title">
+  <div class="shell ideas-inner">
+    <div class="section-head"><h2 id="writing-title">Escrita.</h2><p>As perguntas que orientam meus protótipos e textos sobre comércio, tecnologia e criação de produtos.</p></div>
+    <h3 class="writing-part" id="ideias">Caderno de projetos</h3>
+    <div class="idea-grid">
+      <article>
+        <p class="badge">Protótipo · 2026</p><h4>Qual sessão precisa de mim?</h4>
+        <p>Um sinal discreto no Mac pode ajudar a perceber qual sessão de código está esperando atenção.</p>
+        <details><summary>O que observar</summary><p>Em que momento a notificação evita uma troca de contexto? Quando a própria notificação passa a interromper o trabalho?</p></details>
+        <a class="editorial-action" href="#projeto-notch-bot" data-ficha="notch-bot">Conhecer o Notch Bot <span aria-hidden="true">↗</span></a>
+      </article>
+      <article id="ideia-lumen">
+        <p class="badge">Pesquisa</p><h4>Um agente previsível ainda escolhe?</h4>
+        <p>Vinte experimentos com agentes artificiais investigam essa pergunta e dão origem a um artigo científico em preparação.</p>
+        <details><summary>O que observar</summary><p>O que se repete quando tudo permanece igual? O que muda quando só a memória do agente é alterada?</p></details>
+        <a class="editorial-action" href="cases/lumen-lab/index.html">Conhecer o Lúmen Lab <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="badge">Em desenvolvimento · 2026</p><h4>E se o atendimento começasse no WhatsApp?</h4>
+        <p>Uma conversa pode servir de ponto de partida para organizar documentos da comercialização de sementes e gado.</p>
+        <details><summary>O que observar</summary><p>Quais dados o produtor consegue informar por texto ou áudio? Em que pontos faz diferença repassar a revisão à contabilidade?</p></details>
+        <a class="editorial-action" href="#projeto-oi-ze" data-ficha="oi-ze">Conhecer o Oi, Zé! <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+    <h3 class="writing-part">Textos</h3>
+    <ul class="readings">
+      <li id="escrito-entre-meninos-e-lobos">
+        <span class="badge"><time datetime="2017-06-23">2017</time> · E-commerce</span>
+        <h4>Entre Meninos e Lobos</h4>
+        <details><summary>Sobre o texto</summary><p>Relato de um encontro da comunidade PrestaShop na sede do Mercado Livre.</p></details>
+      </li>
+      <li id="escrito-isolamento-digital">
+        <span class="badge"><time datetime="2023-08-15">2023</time> · Tecnologia e sociedade</span>
+        <h4>Os impactos do isolamento digital, saúde mental e atendimento ao público</h4>
+        <details><summary>Sobre o texto</summary><p>Uma reflexão sobre como a digitalização muda a experiência de pedir e prestar atendimento.</p></details>
+      </li>
+      <li id="escrito-aura">
+        <span class="badge"><time datetime="2024-11-06">2024</time> · Produto</span>
+        <h4>AURA: Uma Jornada de Fé e Sacrifício</h4>
+        <details><summary>Sobre o texto</summary><p>Relato sobre os anos dedicados ao projeto Aura.</p></details>
+        <a class="editorial-action" href="https://medium.com/@contatoarials/aura-uma-jornada-de-f%C3%A9-e-sacrif%C3%ADcio-0397e3190fdc" rel="noopener">Ler no Medium <span aria-hidden="true">↗</span></a>
+      </li>
+    </ul>
+    <a class="editorial-action" href="https://www.linkedin.com/in/vitormartinsg/" rel="noopener">Ver perfil no LinkedIn <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<section id="contato" class="shell connect" aria-labelledby="connect-title">
+  <div class="contact-panel">
+    <div class="contact-text">
+      <h2 id="connect-title">Vamos conversar?</h2>
+      <p>Tem um sistema que precisa nascer, ou um que já não aguenta a operação? Me chame.</p>
+      <p>Trabalho de General Salgado, interior de São Paulo, de forma remota.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="button primary" href="https://wa.me/5517992724747?text=Ol%C3%A1%2C%20V%C3%ADtor%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." rel="noopener"><img class="ui-icon" src="assets/icons/whatsapp-logo.svg" alt="" width="22" height="22">Chamar no WhatsApp</a>
+      <a class="button outline" href="mailto:vitormartinsg@hotmail.com"><img class="ui-icon" src="assets/icons/envelope-simple.svg" alt="" width="20" height="20">Enviar um e-mail</a>
+      <a class="button outline" href="curriculo-vitor-martins.pdf"><img class="ui-icon" src="assets/icons/file-pdf.svg" alt="" width="20" height="20">Abrir o currículo</a>
+      <p class="contact-note">(17) 99272-4747<br>vitormartinsg@hotmail.com</p>
+    </div>
+  </div>
+  <div class="contact-links">
+    <a href="https://www.linkedin.com/in/vitormartinsg/" rel="noopener"><img class="ui-icon" src="assets/icons/linkedin-logo.svg" alt="" width="20" height="20">LinkedIn</a>
+    <a href="https://github.com/render4us" rel="noopener"><img class="ui-icon" src="assets/icons/github-logo.svg" alt="" width="20" height="20">GitHub</a>
+    <a href="https://medium.com/@contatoarials" rel="noopener"><img class="ui-icon" src="assets/icons/medium-logo.svg" alt="" width="20" height="20">Medium</a>
+    <a href="https://www.instagram.com/eu_vitormartinsg/" rel="noopener"><img class="ui-icon" src="assets/icons/instagram-logo.svg" alt="" width="20" height="20">Instagram</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="shell foot-grid">
+    <div class="foot-about">
+      <a class="brand" href="#inicio"><img src="vm.svg" width="29" height="29" alt=""><span>Vítor Martins</span></a>
+      <p>Cofundador e CTO da Roxo.ai. General Salgado, São Paulo.</p>
+    </div>
+    <nav aria-label="Seções do site"><h2>No site</h2><ul>
+      <li><a href="#destaques">Destaques</a></li><li><a href="#frentes">Frentes de trabalho</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#trajetoria">Minha história</a></li><li><a href="#linha-do-tempo">Linha do tempo</a></li><li><a href="#livro">Livro</a></li><li><a href="#artigos">Escrita</a></li>
+    </ul></nav>
+    <nav aria-label="Projetos no ar"><h2>Projetos no ar</h2><ul>
+      <li><a href="https://roxo.ai/" rel="noopener">Roxo.ai</a></li><li><a href="https://redefy.com.br/" rel="noopener">Redefy</a></li><li><a href="https://bjcontrol.com.br/" rel="noopener">bjcontrol</a></li><li><a href="https://lembrebem.com.br/" rel="noopener">LembreBem</a></li><li><a href="https://deyseshoesstore.com.br/" rel="noopener">Deyse Shoes Store</a></li>
+    </ul></nav>
+    <nav aria-label="Contato"><h2>Contato</h2><ul>
+      <li><a href="https://wa.me/5517992724747?text=Ol%C3%A1%2C%20V%C3%ADtor%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." rel="noopener">WhatsApp</a></li><li><a href="mailto:vitormartinsg@hotmail.com">E-mail</a></li><li><a href="curriculo-vitor-martins.pdf">Currículo em PDF</a></li><li><a href="https://www.linkedin.com/in/vitormartinsg/" rel="noopener">LinkedIn</a></li>
+    </ul></nav>
+  </div>
+  <div class="shell foot"><span>© 2026 Vítor Martins</span><a href="#inicio">Voltar ao topo</a></div>
+</footer>
+<aside class="som" id="som" aria-label="Som do site" hidden>
+  <ol class="som-lista" id="som-lista" hidden>
+    <li><button type="button" data-musica="70LcF31zb1H0PyJoS1Sx1r" data-video="XFkzRNyygfk"><strong>Creep</strong><span>Radiohead</span></button></li>
+    <li><button type="button" data-musica="3YuaBvuZqcwN3CEAyyoaei" data-video="7QU1nvuxaMA"><strong>Like a Stone</strong><span>Audioslave</span></button></li>
+    <li><button type="button" data-musica="3RptaQ5Xb8WvtpItZ2f9Hi" data-video="LXEKuttVRIo"><strong>Snuff</strong><span>Slipknot</span></button></li>
+  </ol>
+  <div class="som-mini" id="som-mini" hidden><div id="som-player"></div></div>
+  <div class="som-video" id="som-video" hidden><div id="som-player-video"></div></div>
+  <p class="som-nota" id="som-nota" role="status" hidden></p>
+  <div class="som-acoes">
+    <button type="button" class="som-botao som-trocar" id="som-inteira" hidden>Ouvir inteira</button>
+    <button type="button" class="som-botao som-trocar" id="som-trocar" aria-expanded="false" aria-controls="som-lista" hidden>Músicas</button>
+    <button type="button" class="som-botao" id="som-botao" aria-pressed="false">
+      <img class="ui-icon" src="assets/icons/speaker-slash.svg" alt="" width="22" height="22"><span>Ligar som</span>
+    </button>
+  </div>
+</aside>
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+  <form method="dialog"><button class="close" type="submit" aria-label="Fechar detalhes">×</button></form>
+  <div id="dialog-cover"></div>
+  <p class="eyebrow" id="dialog-category"></p>
+  <h2 id="dialog-title"></h2>
+  <p id="dialog-subtitle"></p>
+  <p id="dialog-body"></p>
+  <ul id="dialog-tec" aria-label="Tecnologias"></ul>
+  <a class="button primary" id="dialog-link" rel="noopener" hidden></a>
+  <a class="button outline" id="dialog-contact" href="https://wa.me/5517992724747?text=Ol%C3%A1%2C%20V%C3%ADtor%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." rel="noopener">Quero algo parecido</a>
+</dialog>
+</body>
+</html>

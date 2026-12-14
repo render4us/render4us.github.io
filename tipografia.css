@@ -1,0 +1,18 @@
+/* Fontes e escala de tamanhos. Vale para todas as páginas. */
+@font-face { font-family: "Bodoni Moda"; src: url("assets/fonts/bodoni-moda-normal.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; font-style: italic; src: url("assets/fonts/bodoni-moda-italic.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/inter-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --serif: "Bodoni Moda", "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-micro: .9375rem;                                  /* 15 px: situação e ano nos cards. Nada menor que isto */
+  --t-mini: 1.0625rem;                                  /* 17 px: etiquetas, tecnologias e legendas */
+  --t-small: 1.125rem;                                  /* 18 px: textos de card, links e botões */
+  --t-body: clamp(1.1875rem, 1.1rem + .4vw, 1.3125rem); /* 19 a 21 px: leitura */
+  --t-lead: clamp(1.35rem, 1.9vw, 1.7rem);              /* frases de apresentação */
+  --t-h4: clamp(1.4rem, 1.9vw, 1.65rem);                /* título de card */
+  --t-h3: clamp(1.75rem, 3vw, 2.6rem);                  /* título de bloco */
+  --t-sub: clamp(2rem, 3.2vw, 2.8rem);                  /* subtítulo com serifa */
+  --t-h2: clamp(2.85rem, 6.2vw, 5.9rem);                /* título de seção */
+}

@@ -1,0 +1,79 @@
+/* Som: botão, mini player e lista, no canto inferior direito */
+.som {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 8;
+  display: grid;
+  justify-items: end;
+  gap: .55rem;
+  width: min(21.5rem, 100vw - 2rem);
+  pointer-events: none;
+}
+.som > * { pointer-events: auto; }
+.som-botao {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: 50px;
+  padding: .6rem 1.15rem .6rem 1rem;
+  border: 1px solid #8d6cb6;
+  border-radius: 25px;
+  color: var(--white);
+  background: #1a1029f2;
+  font: 600 var(--t-small)/1.2 var(--sans);
+  box-shadow: 0 8px 28px #05020b99;
+  transition: background-color .18s, border-color .18s;
+}
+.som-botao .ui-icon { width: 1.3rem; height: 1.3rem; filter: invert(1); }
+.som-botao:hover { border-color: #d9b8ff; background: #33204e; }
+.som-botao[aria-pressed=true] { color: #160c25; border-color: transparent; background: #ccafff; }
+.som-botao[aria-pressed=true] .ui-icon { filter: none; }
+
+.som-acoes { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .4rem; }
+/* O YouTube exige o vídeo visível, com 200 px de altura no mínimo */
+.som-video { width: 100%; height: 200px; overflow: hidden; border-radius: 12px; background: #07040c; box-shadow: 0 12px 36px #05020bb3; }
+.som-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.som-trocar { padding-inline: 1.1rem; }
+.som.ligado .som-botao { min-height: 46px; padding-inline: .85rem; gap: .45rem; font-size: var(--t-micro); }
+.som-mini { width: 100%; height: 80px; overflow: hidden; border-radius: 12px; background: #241633; box-shadow: 0 12px 36px #05020bb3; }
+.som-mini iframe { display: block; border: 0; }
+.som-lista { width: 100%; margin: 0; padding: .4rem; border: 1px solid #77559e; border-radius: .9rem; background: #140d20; box-shadow: 0 20px 60px #05020bcc; list-style: none; }
+.som-lista button {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  width: 100%;
+  min-height: 46px;
+  padding: .35rem .75rem;
+  border: 0;
+  border-radius: .6rem;
+  color: var(--white);
+  background: none;
+  font: 400 var(--t-small)/1.3 var(--sans);
+  text-align: left;
+}
+.som-lista strong { font-weight: 600; }
+.som-lista span { color: var(--muted); font-size: var(--t-mini); }
+.som-lista button:hover { background: #26193a; }
+.som-lista button[aria-current] { background: #332050; }
+/* Barrinhas na música que está tocando */
+.som-lista button[aria-current]::after {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 16px;
+  margin-left: auto;
+  background: linear-gradient(#d9b8ff 0 0) 0 100%/4px 45%, linear-gradient(#d9b8ff 0 0) 50% 100%/4px 100%, linear-gradient(#d9b8ff 0 0) 100% 100%/4px 65%;
+  background-repeat: no-repeat;
+}
+html:not(.motion-paused) .som.tocando .som-lista button[aria-current]::after { animation: barras .9s ease-in-out infinite alternate; }
+@keyframes barras { 50% { background-size: 4px 95%, 4px 40%, 4px 85%; } to { background-size: 4px 60%, 4px 80%, 4px 30%; } }
+.som-nota { margin: 0; padding: .7rem 1rem; border-radius: .7rem; color: var(--white); background: #1a1029f2; font-size: var(--t-micro); line-height: 1.4; }
+.som-nota a { color: #e0caff; }
+
+@media (max-width: 560px) {
+  .som:not(.ligado) #som-botao { padding: 0; width: 50px; justify-content: center; }
+  .som:not(.ligado) #som-botao span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media print { .som { display: none; } }
