@@ -9,18 +9,9 @@
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     html:not(.motion-paused) .top::after { animation: leitura linear both; animation-timeline: scroll(root); }
-    /* Os círculos da capa se aproximam até se cruzarem */
-    html:not(.motion-paused) .book-cover .carbono { animation: aproximar-esq linear both; }
-    html:not(.motion-paused) .book-cover .silicio { animation: aproximar-dir linear both; }
-    html:not(.motion-paused) .book-cover .encontro { animation: encontrar linear both; transform-origin: 100px 60px; }
-    .book-cover { view-timeline: --capa; }
-    html:not(.motion-paused) .book-cover circle { animation-timeline: --capa; animation-range: entry 35% cover 52%; }
   }
 }
 @keyframes leitura { to { transform: scaleX(1); } }
-@keyframes aproximar-esq { from { transform: translateX(-30px); } }
-@keyframes aproximar-dir { from { transform: translateX(30px); } }
-@keyframes encontrar { 0%, 72% { transform: scale(0); } 100% { transform: scale(1); } }
 
 /* As capacidades abrem com altura animada, onde o navegador permite */
 @supports (interpolate-size: allow-keywords) {

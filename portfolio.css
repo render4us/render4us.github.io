@@ -487,21 +487,8 @@ main { overflow-x: clip; }
   align-items: center;
   gap: 2rem clamp(1.8rem, 6vw, 6rem);
 }
-.book-cover {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  aspect-ratio: 2 / 3;
-  padding: 1.5rem 1.35rem 1.3rem;
-  border-radius: .2rem .55rem .55rem .2rem;
-  background: linear-gradient(90deg, #ffffff1f 0 2px, transparent 2px 11px, #0000004d 11px 12px, transparent 12px),
-    radial-gradient(ellipse at 22% 8%, #7a4a66, transparent 62%), radial-gradient(ellipse at 92% 12%, #33508f, transparent 60%), #1b1030;
-  box-shadow: 0 26px 60px #05020bb8, 0 0 0 1px #ffffff14;
-  color: #fcf7ff;
-}
-.book-cover svg { display: block; width: 100%; height: auto; }
-.book-cover p { margin: 0; font: 500 clamp(1.6rem, 2.6vw, 2.3rem)/1.06 var(--serif); font-variation-settings: "opsz" 18; letter-spacing: -.015em; text-wrap: balance; overflow-wrap: normal; }
-.book-cover span { color: #dccbed; font: 500 var(--t-micro)/1.4 var(--sans); letter-spacing: .05em; }
+.book-cover { border-radius: .25rem .6rem .6rem .25rem; box-shadow: 0 30px 70px #05020bcc, 0 0 0 1px #ffffff1f; overflow: hidden; }
+.book-cover img { display: block; width: 100%; height: auto; }
 .book-text h2 { margin: .5rem 0 1.2rem; font: 500 clamp(2.5rem, 5.2vw, 4.9rem)/1.02 var(--serif); font-variation-settings: "opsz" 32; letter-spacing: -.02em; text-wrap: balance; overflow-wrap: normal; }
 .book-quote { margin: 0 0 1.3rem; padding-left: 1.1rem; border-left: 2px solid #a987d2; }
 .book-quote blockquote { margin: 0; color: #f0e2ff; font: italic 560 clamp(1.35rem, 2.3vw, 1.8rem)/1.25 var(--serif); font-variation-settings: "opsz" 11; text-wrap: balance; }
@@ -524,6 +511,9 @@ main { overflow-x: clip; }
   gap: 1.8rem;
   padding-block: clamp(2rem, 4vw, 3.2rem) 1.4rem;
 }
+.projects-more { margin: 1.6rem auto 0; }
+.projects-more:not([hidden]) { display: flex; }
+
 .foot-about p { max-width: 30ch; margin: .7rem 0 0; color: var(--muted); font-size: var(--t-small); }
 .foot-grid h2 { margin: 0 0 .3rem; font: 700 var(--t-small)/1.4 var(--sans); letter-spacing: 0; -webkit-text-stroke: 0; }
 .foot-grid ul { margin: 0; padding: 0; list-style: none; }

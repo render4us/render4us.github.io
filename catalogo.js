@@ -42,7 +42,7 @@
       content.append(tools);
     }
     return {
-      card, slug, title, subtitle, category, description, role, audience, tec, capa, link, caseHref, type,
+      card, slug, experimento:card.hasAttribute('data-experimento'), title, subtitle, category, description, role, audience, tec, capa, link, caseHref, type,
       button: card.querySelector('[data-project]'),
       searchText: normalize([title, subtitle, category, description, role, audience, tec, labels.get(type), link?.textContent, link?.hostname].join(' '))
     };
@@ -90,6 +90,10 @@
   emptyActions.append(clearSearch, allCategories);
   emptyPanel.replaceChildren(emptyMessage, emptyActions);
 
+  // Os experimentos ficam recolhidos até a pessoa pedir, buscar ou filtrar.
+  const maisProjetos = document.getElementById('projects-more');
+  const totalExperimentos = projects.filter(({experimento}) => experimento).length;
+  let experimentosAbertos = false;
   let activeType = allTypes;
   let lastCount;
   let lastSearch;
@@ -128,13 +132,15 @@
     const isFiltered = activeType !== allTypes;
     let count = 0;
     const visible = new Map();
-    for (const {card, type, searchText} of projects) {
+    const recolher = !experimentosAbertos && !isFiltered && !words.length;
+    for (const {card, type, experimento, searchText} of projects) {
       const relevant = (!isFiltered || type === activeType) &&
-        words.every(word => searchText.includes(word));
+        words.every(word => searchText.includes(word)) && !(recolher && experimento);
       card.hidden = !relevant;
       if (!relevant) continue;
       count++;
-      visible.set(type, (visible.get(type) || 0) + 1);
+      const grupo = experimento ? 'experimentos' : type;
+      visible.set(grupo, (visible.get(grupo) || 0) + 1);
     }
     for (const {heading, total, type} of groups) {
       heading.hidden = isFiltered || !visible.has(type);
@@ -147,6 +153,7 @@
       if (active) button.parentElement.scrollLeft = button.offsetLeft - button.parentElement.offsetLeft - 16;
     }
     resultBar.classList.toggle('is-idle', !term && !isFiltered);
+    maisProjetos.hidden = !recolher;
     emptyPanel.hidden = count !== 0;
     if (!count) {
       const termLabel = term ? ' para “' + term + '”' : '';
@@ -185,6 +192,12 @@
     });
   }
   query.addEventListener('input', updateFromInteraction);
+  maisProjetos.textContent = 'Ver também ' + totalExperimentos + ' experimentos e protótipos';
+  maisProjetos.addEventListener('click', () => {
+    experimentosAbertos = true;
+    updateProjects();
+    projects.find(({experimento}) => experimento)?.button.focus({preventScroll:true});
+  });
   resetAll.addEventListener('click', () => resetSearch({clearType:true, clearTerm:true}));
   clearSearch.addEventListener('click', () => resetSearch({clearTerm:true}));
   allCategories.addEventListener('click', () => resetSearch({clearType:true}));
@@ -233,7 +246,7 @@
 
     function showProject(project, trigger) {
       if (dialog.open) return;
-      const {slug, title, subtitle, category, description, role, audience, tec, capa, link, caseHref} = project;
+      const {slug, title, subtitle, category, description, role, audience, tec, capa, link, caseHref, type} = project;
       opener = trigger;
       scrollBeforeDialog = scrollY;
       dialogCategory.textContent = category;
@@ -272,9 +285,11 @@
       } else {
         dialogAction.removeAttribute('href');
       }
+      const pedido = {apps:'Quero um app assim', lojas:'Quero um projeto assim'}[type] || 'Quero um sistema assim';
       const contact = new URL(dialogContact.href);
       contact.search = '?text=' + encodeURIComponent(
-        'Olá, Vítor! Vi o projeto ' + title + ' no seu portfólio e quero conversar sobre algo parecido.');
+        'Olá, Vítor! Vi o projeto ' + title + ' no seu portfólio e ' + pedido.toLowerCase() + '.');
+      dialogContact.textContent = pedido;
       dialogContact.href = contact.href;
       dialogContact.className = 'button ' + (caseHref || link ? 'outline' : 'primary');
       // O diálogo devolve o foco ao elemento ativo na abertura.
